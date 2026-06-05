@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|c:\\users\\enes\\desktop\\finalodevi\\akillikampussistemi\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\infrastructure\\logging\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:infrastructure\\logging\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\infrastructure\\notificationchannels\\notificationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:infrastructure\\notificationchannels\\notificationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\infrastructure\\notificationchannels\\pushchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:infrastructure\\notificationchannels\\pushchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\infrastructure\\notificationchannels\\smschannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:infrastructure\\notificationchannels\\smschannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\infrastructure\\notificationchannels\\emailchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:infrastructure\\notificationchannels\\emailchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\infrastructure\\notificationchannels\\inotificationchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:infrastructure\\notificationchannels\\inotificationchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\application\\services\\notificationcenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:application\\services\\notificationcenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\application\\services\\announcementpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:application\\services\\announcementpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\application\\factories\\announcementfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:application\\factories\\announcementfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\domain\\models\\eventannouncement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:domain\\models\\eventannouncement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\domain\\models\\examannouncement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:domain\\models\\examannouncement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\domain\\models\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:domain\\models\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\domain\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:domain\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\domain\\observers\\iannouncementsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:domain\\observers\\iannouncementsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\domain\\observers\\inotificationobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FC68AF-8EFA-4860-AD8B-04E72CC885D2}|AkilliKampusSistemi.csproj|solutionrelative:domain\\observers\\inotificationobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Presentation\\Program.cs",
+              "RelativeToolTip": "Presentation\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:31:38.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\Logging\\Logger.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Logging\\Logger.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\Logging\\Logger.cs",
+              "RelativeToolTip": "Infrastructure\\Logging\\Logger.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:44:11.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\NotificationFactory.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\NotificationChannels\\NotificationFactory.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\NotificationFactory.cs",
+              "RelativeToolTip": "Infrastructure\\NotificationChannels\\NotificationFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:43:31.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PushChannel.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\PushChannel.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\NotificationChannels\\PushChannel.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\PushChannel.cs",
+              "RelativeToolTip": "Infrastructure\\NotificationChannels\\PushChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:42:53.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SmsChannel.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\SmsChannel.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\NotificationChannels\\SmsChannel.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\SmsChannel.cs",
+              "RelativeToolTip": "Infrastructure\\NotificationChannels\\SmsChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:42:06.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailChannel.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\EmailChannel.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\NotificationChannels\\EmailChannel.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\EmailChannel.cs",
+              "RelativeToolTip": "Infrastructure\\NotificationChannels\\EmailChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:41:55.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "INotificationChannel.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\INotificationChannel.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\NotificationChannels\\INotificationChannel.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Infrastructure\\NotificationChannels\\INotificationChannel.cs",
+              "RelativeToolTip": "Infrastructure\\NotificationChannels\\INotificationChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:41:31.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NotificationCenter.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Application\\Services\\NotificationCenter.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\NotificationCenter.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Application\\Services\\NotificationCenter.cs",
+              "RelativeToolTip": "Application\\Services\\NotificationCenter.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwCgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:41:07.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AnnouncementPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Application\\Services\\AnnouncementPublisher.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\AnnouncementPublisher.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Application\\Services\\AnnouncementPublisher.cs",
+              "RelativeToolTip": "Application\\Services\\AnnouncementPublisher.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwCUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:40:43.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnnouncementFactory.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Application\\Factories\\AnnouncementFactory.cs",
+              "RelativeDocumentMoniker": "Application\\Factories\\AnnouncementFactory.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Application\\Factories\\AnnouncementFactory.cs",
+              "RelativeToolTip": "Application\\Factories\\AnnouncementFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:40:20.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventAnnouncement.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Models\\EventAnnouncement.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\EventAnnouncement.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Models\\EventAnnouncement.cs",
+              "RelativeToolTip": "Domain\\Models\\EventAnnouncement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:39:51.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExamAnnouncement.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Models\\ExamAnnouncement.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\ExamAnnouncement.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Models\\ExamAnnouncement.cs",
+              "RelativeToolTip": "Domain\\Models\\ExamAnnouncement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:39:15.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Announcement.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Models\\Announcement.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Announcement.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Models\\Announcement.cs",
+              "RelativeToolTip": "Domain\\Models\\Announcement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:38:53.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Entities\\Teacher.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Teacher.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Entities\\Teacher.cs",
+              "RelativeToolTip": "Domain\\Entities\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:38:28.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "Domain\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:38:04.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:36:22.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAnnouncementSubject.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Observers\\IAnnouncementSubject.cs",
+              "RelativeDocumentMoniker": "Domain\\Observers\\IAnnouncementSubject.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Observers\\IAnnouncementSubject.cs",
+              "RelativeToolTip": "Domain\\Observers\\IAnnouncementSubject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:36:03.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "INotificationObserver.cs",
+              "DocumentMoniker": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Observers\\INotificationObserver.cs",
+              "RelativeDocumentMoniker": "Domain\\Observers\\INotificationObserver.cs",
+              "ToolTip": "C:\\Users\\ENES\\Desktop\\FinalOdevi\\AkilliKampusSistemi\\Domain\\Observers\\INotificationObserver.cs",
+              "RelativeToolTip": "Domain\\Observers\\INotificationObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:35:29.295Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

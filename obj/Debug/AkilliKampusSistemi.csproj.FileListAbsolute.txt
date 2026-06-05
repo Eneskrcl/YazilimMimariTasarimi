@@ -1,0 +1,7 @@
+C:\Users\ENES\Desktop\FinalOdevi\AkilliKampusSistemi\bin\Debug\AkilliKampusSistemi.exe.config
+C:\Users\ENES\Desktop\FinalOdevi\AkilliKampusSistemi\bin\Debug\AkilliKampusSistemi.exe
+C:\Users\ENES\Desktop\FinalOdevi\AkilliKampusSistemi\bin\Debug\AkilliKampusSistemi.pdb
+C:\Users\ENES\Desktop\FinalOdevi\AkilliKampusSistemi\obj\Debug\AkilliKampusSistemi.csproj.AssemblyReference.cache
+C:\Users\ENES\Desktop\FinalOdevi\AkilliKampusSistemi\obj\Debug\AkilliKampusSistemi.csproj.CoreCompileInputs.cache
+C:\Users\ENES\Desktop\FinalOdevi\AkilliKampusSistemi\obj\Debug\AkilliKampusSistemi.exe
+C:\Users\ENES\Desktop\FinalOdevi\AkilliKampusSistemi\obj\Debug\AkilliKampusSistemi.pdb
